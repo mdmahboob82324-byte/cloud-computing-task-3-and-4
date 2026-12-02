@@ -1,0 +1,167 @@
+{
+ "intents": [
+  {
+   "tag": "greeting",
+   "patterns": [
+    "hi",
+    "hello",
+    "hey there",
+    "good morning",
+    "good evening",
+    "is anyone there",
+    "hello how are you"
+   ],
+   "responses": [
+    "Hello! Welcome to ShopEase. How can I help you today?",
+    "Hi there! Ask me about orders, shipping, returns or payments."
+   ]
+  },
+  {
+   "tag": "goodbye",
+   "patterns": [
+    "bye",
+    "goodbye",
+    "see you later",
+    "talk to you later",
+    "that is all",
+    "have a nice day"
+   ],
+   "responses": [
+    "Goodbye! Thanks for visiting ShopEase.",
+    "See you soon! Happy shopping."
+   ]
+  },
+  {
+   "tag": "thanks",
+   "patterns": [
+    "thanks",
+    "thank you",
+    "thanks a lot",
+    "that was helpful",
+    "great thanks for the help",
+    "appreciate it"
+   ],
+   "responses": [
+    "You're welcome! Anything else I can help with?"
+   ]
+  },
+  {
+   "tag": "shipping",
+   "patterns": [
+    "how long does delivery take",
+    "shipping time",
+    "when will my order arrive",
+    "delivery charges",
+    "do you ship internationally",
+    "how much is shipping",
+    "delivery options",
+    "number of days for shipping",
+    "delivery within how many days",
+    "is delivery free"
+   ],
+   "responses": [
+    "Standard delivery takes 3-5 business days and express takes 1-2 days. Shipping is free on orders above Rs 499."
+   ]
+  },
+  {
+   "tag": "order_tracking",
+   "patterns": [
+    "where is my order",
+    "track my order",
+    "order status",
+    "how can i track my package",
+    "i want to know my order location",
+    "tracking number"
+   ],
+   "responses": [
+    "You can track your order under My Account > Orders, or use the tracking link sent to your email."
+   ]
+  },
+  {
+   "tag": "returns",
+   "patterns": [
+    "how do i return a product",
+    "return policy",
+    "i want a refund",
+    "can i exchange an item",
+    "item is damaged",
+    "money back",
+    "wrong product received"
+   ],
+   "responses": [
+    "We accept returns within 7 days of delivery. Go to My Orders > Return Item. Refunds reach you in 5-7 business days."
+   ]
+  },
+  {
+   "tag": "payment",
+   "patterns": [
+    "what payment methods do you accept",
+    "can i pay by upi",
+    "do you accept credit card",
+    "cash on delivery available",
+    "payment failed",
+    "is online payment safe",
+    "emi options"
+   ],
+   "responses": [
+    "We accept UPI, debit/credit cards, net banking, wallets and cash on delivery. All online payments are encrypted and secure."
+   ]
+  },
+  {
+   "tag": "cancel",
+   "patterns": [
+    "cancel my order",
+    "how to cancel an order",
+    "i want to cancel",
+    "stop my order",
+    "change my mind about the order"
+   ],
+   "responses": [
+    "You can cancel before the order ships from My Orders > Cancel. After shipping, please use the return option."
+   ]
+  },
+  {
+   "tag": "offers",
+   "patterns": [
+    "any discounts available",
+    "do you have coupons",
+    "current offers",
+    "promo code",
+    "sale going on",
+    "student discount"
+   ],
+   "responses": [
+    "Check our Offers page for live deals. New customers get 10% off with code WELCOME10."
+   ]
+  },
+  {
+   "tag": "contact",
+   "patterns": [
+    "how can i contact support",
+    "customer care number",
+    "talk to a human",
+    "i need to speak to an agent",
+    "support email",
+    "contact details"
+   ],
+   "responses": [
+    "Reach our support team at support@shopease.example or call 1800-000-000 (9am-9pm). I can also connect you to an agent."
+   ]
+  },
+  {
+   "tag": "hours",
+   "patterns": [
+    "what are your working hours",
+    "when are you open",
+    "is support available on sunday",
+    "business hours",
+    "what time does support open",
+    "opening and closing time",
+    "which days are you open"
+   ],
+   "responses": [
+    "Our support team is available daily from 9am to 9pm. This chatbot is available 24/7."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: buspass
+      POSTGRES_PASSWORD: buspass
+      POSTGRES_DB: buspass
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U buspass"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      DATABASE_URL: postgres://buspass:buspass@db:5432/buspass
+      JWT_SECRET: local-dev-jwt-secret-change-me
+      QR_SECRET: local-dev-qr-secret-change-me
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
